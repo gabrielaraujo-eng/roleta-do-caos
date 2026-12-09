@@ -1,6 +1,6 @@
 # Roleta do Caos
 
-![Banner da Roleta do Caos](assets/banner.png)
+[![Banner da Roleta do Caos](assets/banner.png)](https://gabrielaraujo-eng.github.io/roleta-do-caos/)
 
 > Roleta de sorteios para a sala de aula, criada por [Gabriel Lúcio de Araújo](https://github.com/gabrielaraujo-eng).
 
