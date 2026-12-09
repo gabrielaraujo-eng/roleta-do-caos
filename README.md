@@ -85,22 +85,6 @@ As fontes vêm do Google Fonts e caem para as fontes do sistema quando não carr
 └── .nojekyll
 ```
 
-## Rodar localmente
-
-Como o projeto usa módulos ES, abra por um servidor local simples:
-
-```bash
-python3 -m http.server 8000
-```
-
-Depois acesse `http://localhost:8000/`. Não há `npm install`, build ou etapa de compilação.
-
-## Publicação
-
-O repositório é estático e está pronto para o GitHub Pages. O workflow em `.github/workflows/pages.yml` publica a raiz do projeto a cada push na branch `main`. Nas configurações do repositório, em **Pages**, selecione **GitHub Actions** como origem.
-
-Também é possível publicar pela branch: em **Settings → Pages**, escolha **Deploy from a branch**, branch `main` e pasta `/ (root)`. O arquivo `.nojekyll` evita o processamento desnecessário pelo Jekyll.
-
 ## Créditos
 
 Idealização, design e desenvolvimento:
