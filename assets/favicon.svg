@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Roleta do Caos">
+<defs>
+  <radialGradient id="hub" cx="38%" cy="30%">
+    <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#1a1030"/>
+  </radialGradient>
+</defs>
+<rect width="64" height="64" rx="14" fill="#08060f"/>
+<circle cx="32" cy="32" r="28" fill="none" stroke="#38bdf8" stroke-width="1.6" opacity=".9"/>
+<path d="M32 32 L32.00 7.00 A25 25 0 0 1 48.07 12.85 Z" fill="#7c3aed" stroke="#08060f" stroke-width="1"/><path d="M32 32 L48.07 12.85 A25 25 0 0 1 56.62 27.66 Z" fill="#1d4ed8" stroke="#08060f" stroke-width="1"/><path d="M32 32 L56.62 27.66 A25 25 0 0 1 53.65 44.50 Z" fill="#ea580c" stroke="#08060f" stroke-width="1"/><path d="M32 32 L53.65 44.50 A25 25 0 0 1 40.55 55.49 Z" fill="#5b21b6" stroke="#08060f" stroke-width="1"/><path d="M32 32 L40.55 55.49 A25 25 0 0 1 23.45 55.49 Z" fill="#1e40af" stroke="#08060f" stroke-width="1"/><path d="M32 32 L23.45 55.49 A25 25 0 0 1 10.35 44.50 Z" fill="#c2410c" stroke="#08060f" stroke-width="1"/><path d="M32 32 L10.35 44.50 A25 25 0 0 1 7.38 27.66 Z" fill="#6d28d9" stroke="#08060f" stroke-width="1"/><path d="M32 32 L7.38 27.66 A25 25 0 0 1 15.93 12.85 Z" fill="#2563eb" stroke="#08060f" stroke-width="1"/><path d="M32 32 L15.93 12.85 A25 25 0 0 1 32.00 7.00 Z" fill="#f97316" stroke="#08060f" stroke-width="1"/>
+<circle cx="32" cy="32" r="8.5" fill="url(#hub)" stroke="#f4f1ff" stroke-width="1.2"/>
+<circle cx="32" cy="32" r="2.2" fill="#fb923c"/>
+<path d="M32 2.5 L28 9 L36 9 Z" fill="#fb923c"/>
+</svg>
